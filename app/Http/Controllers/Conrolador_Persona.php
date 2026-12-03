@@ -208,7 +208,7 @@ class Conrolador_Persona extends Controller
                     $obraSocial =
                         ObraSocial::create(
                             [
-                                'razon_social' =>
+                                'siglas' =>
                                     $nombreObraSocial
                             ]
                         );
