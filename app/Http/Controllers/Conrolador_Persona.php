@@ -376,7 +376,7 @@ class Conrolador_Persona extends Controller
 
                     'sexo' =>
                         !empty($item['sexo'])
-                            ? trim($item['sexo'])
+                            ? strtoupper(trim($item['sexo']))
                             : null,
 
                     'fecha_nacimiento' =>
