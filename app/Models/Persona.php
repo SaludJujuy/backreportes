@@ -175,6 +175,7 @@ class Persona extends Model
         return Persona::select('sexo')
             ->whereNotNull('sexo')
             ->where('sexo', '<>', '')
+            ->selectRaw('UPPER(TRIM(sexo)) as sexo')
             ->distinct()
             ->orderBy('sexo')
             ->get();
